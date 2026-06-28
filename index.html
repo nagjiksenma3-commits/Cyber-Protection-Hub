@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cyber Protection Hub</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Cyber Security home">
+        <span class="brand-mark">C</span>
+        <span>Cyber Protection Hub</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#audit">Audit</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="#audit">Scan Now</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Cyber security protection">
+        <img class="hero-image" src="assets/cyber-hero.png" alt="">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">24/7 digital defence</p>
+          <h1>Cyber Protection Hub</h1>
+          <p class="hero-copy">
+            Protect your business accounts, websites, and devices with focused cyber hygiene,
+            fast risk checks, and clear incident response.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#audit">Start Free Check</a>
+            <a class="ghost-btn" href="#features">View Services</a>
+          </div>
+          <div class="trust-row" aria-label="Security highlights">
+            <span>Threat Monitoring</span>
+            <span>Account Safety</span>
+            <span>Rapid Response</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="features">
+        <div class="section-heading">
+          <p class="eyebrow">Core protection</p>
+          <h2>Simple features, serious security.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-2.9 8.8-7 10-4.1-1.2-7-5.4-7-10V6l7-3z"/><path d="M9.5 12l1.7 1.7 3.8-4"/></svg>
+            </span>
+            <h3>Security Audit</h3>
+            <p>Check important basics like HTTPS, backups, multi-factor login, updates, and endpoint protection.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 19h16"/><path d="M7 16V9a5 5 0 0 1 10 0v7"/><path d="M9 13h6"/></svg>
+            </span>
+            <h3>Password Defence</h3>
+            <p>Test password strength instantly and get practical suggestions before risky passwords reach production.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 8h8"/><path d="M8 12h5"/><path d="M8 16h7"/></svg>
+            </span>
+            <h3>Incident Checklist</h3>
+            <p>Follow a calm, step-by-step plan when an account, website, or device looks compromised.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="tools" id="audit">
+        <div class="section-heading">
+          <p class="eyebrow">Live tools</p>
+          <h2>Run a quick cyber check.</h2>
+        </div>
+
+        <div class="tool-layout">
+          <article class="tool-panel">
+            <div class="tool-title">
+              <h3>Risk Audit</h3>
+              <span id="riskBadge">Ready</span>
+            </div>
+            <form class="audit-form" id="auditForm">
+              <label><input type="checkbox" name="https"> Website uses HTTPS</label>
+              <label><input type="checkbox" name="mfa"> Admin accounts use MFA</label>
+              <label><input type="checkbox" name="backup"> Backup tested this month</label>
+              <label><input type="checkbox" name="updates"> Systems updated in last 30 days</label>
+              <label><input type="checkbox" name="antivirus"> Endpoint protection enabled</label>
+            </form>
+            <div class="score-ring" aria-live="polite">
+              <strong id="riskScore">0%</strong>
+              <span id="riskText">Select your current controls.</span>
+            </div>
+          </article>
+
+          <article class="tool-panel">
+            <div class="tool-title">
+              <h3>Password Check</h3>
+              <span id="passwordBadge">Hidden</span>
+            </div>
+            <label class="input-label" for="passwordInput">Enter a sample password</label>
+            <input id="passwordInput" type="password" autocomplete="new-password" placeholder="Try a stronger password">
+            <div class="meter" aria-hidden="true"><span id="meterFill"></span></div>
+            <p class="hint" id="passwordHint">Use length, upper/lowercase, numbers, and symbols.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="response">
+        <div class="response-copy">
+          <p class="eyebrow">When something feels wrong</p>
+          <h2>Incident response that keeps people moving.</h2>
+          <p>Use this mini checklist for first response. It gives a clear sequence without panic or confusion.</p>
+        </div>
+        <div class="checklist" id="checklist">
+          <button type="button">Disconnect affected device</button>
+          <button type="button">Reset important passwords</button>
+          <button type="button">Enable MFA everywhere</button>
+          <button type="button">Review login activity</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div>
+        <strong>Cyber Security</strong>
+        <p>Website security, account protection, and fast-response guidance.</p>
+      </div>
+      <a class="primary-btn small" href="mailto:security@cybersecurity.example">Contact Security Team</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
